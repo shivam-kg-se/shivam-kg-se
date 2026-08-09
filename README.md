@@ -1,206 +1,202 @@
 # Hi, I'm Shivam 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Java+Backend+Developer;Spring+Boot+%7C+Microservices;DSA+%7C+System+Design;Building+Scalable+Backend+Systems" alt="Typing SVG" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=750&lines=Backend+Software+Engineer+in+Progress;Java+%7C+Spring+Boot+%7C+Microservices;Building+Reliable+%26+Scalable+Systems;Learning+Systems%2C+Not+Just+Frameworks" alt="Typing SVG" />
+</p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:6C63FF&height=120&section=header" />
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,oracle,redis,git,github,maven,idea&perline=5" />
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a **B.Tech CSIT student** focused on becoming a strong **Backend Software Engineer**.
+I'm a **B.Tech CSIT student focused on Backend Engineering**, with a strong interest in building reliable, maintainable, and scalable software systems.
 
-I enjoy building backend systems with **Java and Spring Boot** and learning how scalable applications work internally — from APIs and databases to caching, messaging, security and distributed systems.
+My primary ecosystem is **Java + Spring Boot**.
 
-```java
-public class Shivam {
+I enjoy understanding what happens behind the API — from **concurrency and database transactions to caching, security, microservices, and distributed systems**.
 
-    String role = "Backend Software Engineer";
-    String[] languages = {"Java", "Kotlin", "SQL"};
-
-    String[] backend = {
-        "Spring Boot",
-        "REST APIs",
-        "Microservices",
-        "Spring Security"
-    };
-
-    String[] learning = {
-        "System Design",
-        "Distributed Systems",
-        "Cloud"
-    };
-
-    String currentGoal = "Build scalable production-ready systems";
-}
-```
+I don't want to just learn frameworks.
+I want to understand **how systems work, why they are designed a certain way, and what happens when they scale**.
 
 ---
 
-## 🚀 What I'm Currently Doing
-
-* 🔭 Building **Java + Spring Boot** backend projects
-* 🌱 Learning **Microservices & System Design**
-* ☁️ Exploring **Cloud & Distributed Systems**
-* 🧠 Solving **DSA problems using Java**
-* 🛠️ Building developer-focused tools and libraries
-* 🤝 Interested in **Open Source**
-
----
-
-## ⚡ Tech Stack
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=java,kotlin,spring,mysql,oracle,redis,kafka,docker,git,github,maven,idea&perline=6" />
-
-</p>
-
----
-
-## 🔥 Featured Projects
-
-### 🏦 Digital Banking Application
-
-A backend-focused banking system built with Java and Spring Boot.
-
-**Features:**
-
-* 🔐 JWT Authentication
-* 👤 User & Account Management
-* 💰 Deposits & Withdrawals
-* 💸 Money Transfers
-* 📊 Transaction History
-* 🔒 Secure Password Hashing
-* 🗄️ Database Integration
-
----
-
-### ⚙️ Java Rate Limiter
-
-A lightweight Java-based rate limiting library designed to control API request traffic.
-
-Exploring concepts such as:
-
-* Token Bucket
-* Sliding Window
-* Concurrency
-* Thread Safety
-* Distributed Rate Limiting
-
----
-
-### 🧠 Rule Engine
-
-A Java-based rule engine for evaluating dynamic business rules without hardcoding application logic.
+## ⚙️ Engineering Focus
 
 ```text
-Request
-   │
-   ▼
-┌──────────────┐
-│  Rule Engine │
-└──────┬───────┘
-       │
- ┌─────┼─────┐
- ▼     ▼     ▼
-Rule1 Rule2 Rule3
- │     │     │
- └─────┼─────┘
-       ▼
-    Decision
+Java
+ │
+ ├── OOP
+ ├── Collections
+ ├── Multithreading
+ ├── Concurrency
+ └── JVM Fundamentals
+ │
+ ▼
+Spring Boot
+ │
+ ├── REST APIs
+ ├── Spring Security
+ ├── Spring Data JPA
+ └── Application Architecture
+ │
+ ▼
+Microservices
+ │
+ ├── Service Communication
+ ├── Redis
+ └── Distributed Architecture
+ │
+ ▼
+System Design
+ │
+ ├── Scalability
+ ├── Reliability
+ ├── Caching
+ ├── Consistency
+ └── Distributed Systems
 ```
 
 ---
 
-## 📚 My Learning Path
+## 🛠️ Tech Stack
 
-<p align="center">
+### 💻 Core Stack
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&color=6C63FF&center=true&vCenter=true&width=700&lines=Java+%E2%86%92+Spring+Boot;Spring+Boot+%E2%86%92+Microservices;Microservices+%E2%86%92+System+Design;System+Design+%E2%86%92+Cloud;DSA+%E2%86%92+Better+Problem+Solving" />
-
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,oracle,redis&perline=5" />
 </p>
+
+`Java` · `Spring Boot` · `Spring Data JPA` · `Spring Security` · `REST APIs`
+
+### 🗄️ Databases
+
+`MySQL` · `Oracle` · `Redis`
+
+### 🔧 Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,maven,idea&perline=4" />
+</p>
+
+`Git` · `GitHub` · `Maven` · `IntelliJ IDEA`
 
 ---
 
-## 🧠 DSA Journey
+## 🌱 Currently Learning
+
+<p>
+  <img src="https://skillicons.dev/icons?i=kotlin,docker&perline=2" />
+</p>
+
+### Kotlin
+
+Exploring Kotlin as a modern JVM language and expanding my understanding of the Kotlin ecosystem.
+
+### Docker
+
+Learning containerization, images, containers, networking, and how backend applications are packaged and deployed.
+
+### ☁️ Cloud
+
+Exploring cloud fundamentals and how backend applications are deployed and operated at scale.
+
+### 🏗️ System Design
+
+Going deeper into scalable architectures, distributed systems, caching, reliability, and performance.
+
+---
+
+## 🧠 Problem Solving
+
+I regularly practice **Data Structures & Algorithms using Java** to strengthen my problem-solving and algorithmic thinking.
+
+My focus is on understanding:
+
+* Time & space complexity
+* Data structure selection
+* Algorithmic trade-offs
+* Optimization
+* Writing clean and efficient solutions
 
 ```text
-Arrays
-   ↓
-Binary Search
-   ↓
-Strings
-   ↓
-Linked List
-   ↓
-Stack & Queue
-   ↓
-Trees
-   ↓
-Graphs
-   ↓
-Dynamic Programming
+Understand
+    ↓
+Design
+    ↓
+Implement
+    ↓
+Analyze
+    ↓
+Optimize
 ```
 
-> Consistency > motivation.
+---
+
+## 🔍 Engineering Mindset
+
+I like asking questions beyond:
+
+> **"Does this code work?"**
+
+I want to understand:
+
+* What happens when traffic increases?
+* Where will the bottleneck appear?
+* What happens when a service fails?
+* How should data remain consistent?
+* When should caching be introduced?
+* How should services communicate?
+* How can the system remain maintainable as it grows?
+
+That's the kind of engineering thinking I'm working toward.
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=shivam-kg-se&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=shivam-kg-se&theme=tokyonight&hide_border=true" height="180"/>
-
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
-
-</p>
-
----
-
-## 🎯 2026 Goals
+## 🎯 Career Direction
 
 ```text
-☑ Strengthen Core Java
-☑ Master Spring Boot
-☑ Build production-style projects
-☑ Improve DSA
-☐ Master Microservices
-☐ Learn System Design deeply
-☐ Learn Cloud
-☐ Contribute to Open Source
-☐ Crack a strong Backend Engineering role
+Backend Engineering
+        ↓
+Microservices
+        ↓
+System Design
+        ↓
+Distributed Systems
+        ↓
+Cloud
 ```
+
+My goal is to become a **strong Backend Software Engineer** capable of designing and building production-grade systems.
 
 ---
 
-## 🤝 Let's Connect
+## 📊 GitHub
 
 <p align="center">
+  <a href="https://github.com/shivam-kg-se">
+    <img src="https://img.shields.io/github/followers/shivam-kg-se?style=for-the-badge&logo=github&label=Followers" />
+  </a>
+  <a href="https://github.com/shivam-kg-se?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-View%20My%20Code-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
-<a href="https://github.com/shivam-kg-se">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+---
 
+## 📌 Philosophy
+
+> **Don't just learn how to use a technology.
+> Understand how it works, why it exists, and when to use it.**
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:161B22&height=100&section=footer" />
 </p>
 
 <p align="center">
-  <b>Build → Break → Learn → Repeat 🚀</b>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:36BCF7&height=100&section=footer" />
+  <b>Build. Understand. Improve. 🚀</b>
 </p>
