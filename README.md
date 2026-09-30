@@ -1,202 +1,124 @@
-# Hi, I'm Shivam 👋
+# Hi, I'm Shivam Kumar Gupta 👋
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=750&lines=Backend+Software+Engineer+in+Progress;Java+%7C+Spring+Boot+%7C+Microservices;Building+Reliable+%26+Scalable+Systems;Learning+Systems%2C+Not+Just+Frameworks" alt="Typing SVG" />
-</p>
+### Java Backend Developer | Spring Boot | Microservices
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,oracle,redis,git,github,maven,idea&perline=5" />
-</p>
+I'm a B.Tech Computer Science & Information Technology student focused on **Java backend development**.
 
----
+I build backend applications using **Java, Spring Boot, REST APIs, Spring Data JPA, Spring Security, Microservices, MySQL, Redis, and Spring Batch**.
 
-## 👨‍💻 About Me
-
-I'm a **B.Tech CSIT student focused on Backend Engineering**, with a strong interest in building reliable, maintainable, and scalable software systems.
-
-My primary ecosystem is **Java + Spring Boot**.
-
-I enjoy understanding what happens behind the API — from **concurrency and database transactions to caching, security, microservices, and distributed systems**.
-
-I don't want to just learn frameworks.
-I want to understand **how systems work, why they are designed a certain way, and what happens when they scale**.
-
----
-
-## ⚙️ Engineering Focus
-
-```text
-Java
- │
- ├── OOP
- ├── Collections
- ├── Multithreading
- ├── Concurrency
- └── JVM Fundamentals
- │
- ▼
-Spring Boot
- │
- ├── REST APIs
- ├── Spring Security
- ├── Spring Data JPA
- └── Application Architecture
- │
- ▼
-Microservices
- │
- ├── Service Communication
- ├── Redis
- └── Distributed Architecture
- │
- ▼
-System Design
- │
- ├── Scalability
- ├── Reliability
- ├── Caching
- ├── Consistency
- └── Distributed Systems
-```
+I'm particularly interested in writing **clean, maintainable backend code** and understanding how real-world applications are structured.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 💻 Core Stack
+### Languages
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,oracle,redis&perline=5" />
-</p>
+### Backend
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat&logo=spring&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat&logo=springsecurity&logoColor=white)
+![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=flat&logo=spring&logoColor=white)
+![Spring Batch](https://img.shields.io/badge/Spring%20Batch-6DB33F?style=flat&logo=spring&logoColor=white)
 
-`Java` · `Spring Boot` · `Spring Data JPA` · `Spring Security` · `REST APIs`
+### Database & Caching
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
 
-### 🗄️ Databases
-
-`MySQL` · `Oracle` · `Redis`
-
-### 🔧 Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,maven,idea&perline=4" />
-</p>
-
-`Git` · `GitHub` · `Maven` · `IntelliJ IDEA`
-
----
-
-## 🌱 Currently Learning
-
-<p>
-  <img src="https://skillicons.dev/icons?i=kotlin,docker&perline=2" />
-</p>
-
-### Kotlin
-
-Exploring Kotlin as a modern JVM language and expanding my understanding of the Kotlin ecosystem.
-
-### Docker
-
-Learning containerization, images, containers, networking, and how backend applications are packaged and deployed.
-
-### ☁️ Cloud
-
-Exploring cloud fundamentals and how backend applications are deployed and operated at scale.
-
-### 🏗️ System Design
-
-Going deeper into scalable architectures, distributed systems, caching, reliability, and performance.
+### Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat&logo=intellijidea&logoColor=white)
 
 ---
 
-## 🧠 Problem Solving
+## 🚀 Featured Projects
 
-I regularly practice **Data Structures & Algorithms using Java** to strengthen my problem-solving and algorithmic thinking.
+### 🔍 CodeGuard — Java Code Health & Risk Analyzer
 
-My focus is on understanding:
+A **Core Java static-analysis tool** that scans Java projects and identifies code quality, maintainability, and engineering risks.
 
-* Time & space complexity
-* Data structure selection
-* Algorithmic trade-offs
-* Optimization
-* Writing clean and efficient solutions
+**Key Features**
 
-```text
-Understand
-    ↓
-Design
-    ↓
-Implement
-    ↓
-Analyze
-    ↓
-Optimize
-```
+- Custom tokenizer and source-code scanner
+- Class, method, import, and dependency extraction
+- Complexity and coupling analysis
+- Dependency-graph analysis
+- Circular dependency detection
+- Change-impact analysis
+- Duplicate-code detection
+- CLI-based code-health reporting
+
+**Tech:** `Core Java` · `Java NIO` · `Data Structures` · `Graph Algorithms` · `Static Analysis`
 
 ---
 
-## 🔍 Engineering Mindset
+### 🏥 Insurance System for Health
 
-I like asking questions beyond:
+An **enterprise health-insurance system** built with Java and Spring Boot, consisting of 8 modules:
 
-> **"Does this code work?"**
+`Administration` · `User Management` · `Application Registration` · `Data Collection` · `Eligibility Determination` · `Correspondence` · `Benefit Insurance` · `Reports`
 
-I want to understand:
+**Key Areas**
 
-* What happens when traffic increases?
-* Where will the bottleneck appear?
-* What happens when a service fails?
-* How should data remain consistent?
-* When should caching be introduced?
-* How should services communicate?
-* How can the system remain maintainable as it grows?
+- SSN-based application validation
+- Rule-based eligibility processing
+- Benefit processing and correspondence
+- Spring Batch workflows
+- REST API development and documentation
+- SOLID principles and layered architecture
 
-That's the kind of engineering thinking I'm working toward.
-
----
-
-## 🎯 Career Direction
-
-```text
-Backend Engineering
-        ↓
-Microservices
-        ↓
-System Design
-        ↓
-Distributed Systems
-        ↓
-Cloud
-```
-
-My goal is to become a **strong Backend Software Engineer** capable of designing and building production-grade systems.
+**Tech:** `Java` · `Spring Boot` · `Microservices` · `Spring Data JPA` · `MySQL` · `Spring Batch` · `Swagger/OpenAPI`
 
 ---
 
-## 📊 GitHub
+## 💻 Problem Solving
 
-<p align="center">
+I practice **Data Structures & Algorithms using Java** to improve problem-solving and algorithmic thinking.
+
+- **150+** problems solved on [LeetCode](https://leetcode.com/)
+- **100+** problems solved on [GeeksforGeeks](https://www.geeksforgeeks.org/)
+
+My focus is on choosing the right data structure, analyzing time and space complexity, and writing clean and efficient solutions.
+
+---
+
+## 🏆 Achievements
+
+- **TCS iON NQT – IT:** Scored **100% (600/600)** in the Java Programming Hands-On Assessment.
+- **Java DSA Certification** — Apna College
+- **Java Backend Online Training** — NareshIT
+
+---
+
+## 📚 Currently Focusing On
+
+- Strengthening **Core Java**
+- Building backend applications with **Spring Boot**
+- Deepening **Microservices** concepts
+- Improving **database and caching** knowledge
+- Understanding **software architecture and system design**
+
+---
+
+## 📫 Connect With Me
+
+<p align="left">
+  <a href="mailto:shivam.kg.se@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/shivamkgse">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
   <a href="https://github.com/shivam-kg-se">
-    <img src="https://img.shields.io/github/followers/shivam-kg-se?style=for-the-badge&logo=github&label=Followers" />
-  </a>
-  <a href="https://github.com/shivam-kg-se?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-View%20My%20Code-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 ---
 
-## 📌 Philosophy
-
-> **Don't just learn how to use a technology.
-> Understand how it works, why it exists, and when to use it.**
-
----
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:161B22&height=100&section=footer" />
-</p>
-
-<p align="center">
-  <b>Build. Understand. Improve. 🚀</b>
+  <b>Building backend systems. Learning by building. 🚀</b>
 </p>
