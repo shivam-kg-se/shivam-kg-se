@@ -22,9 +22,9 @@ I build REST APIs and developer tools in Java. I enjoy following a request throu
 
 | Area | Skills |
 |---|---|
-| **Languages** | Java, SQL, JavaScript |
+| **Languages** | Java |
 | **Backend** | Spring Boot, Spring MVC, Spring Security, REST APIs, JWT, Spring Batch |
-| **Data** | Spring Data JPA, Hibernate, JDBC, PostgreSQL, MySQL, Redis |
+| **Data** | Spring Data JPA, Hibernate, PostgreSQL, MySQL |
 | **Microservices** | Spring Cloud Gateway, Eureka, Config Server, Spring Boot Admin |
 | **Frontend** | React, HTML, CSS, Tailwind CSS, Axios |
 | **Testing & tools** | JUnit, MockMvc, Git, GitHub, Docker, Maven, Postman, Swagger / OpenAPI |
@@ -33,9 +33,8 @@ I build REST APIs and developer tools in Java. I enjoy following a request throu
 <summary><strong>Core Java, software design and database skills</strong></summary>
 
 - **Java** · Collections, generics, streams, lambda expressions, exception handling and Java NIO
-- **Concurrency** · Multithreading, synchronization and the Executor framework
-- **Design** · Object-oriented programming, SOLID principles, design patterns and layered architecture
-- **Databases** · Schema design, joins, normalization, transactions and stored procedures
+- **Design** · Object-oriented programming, SOLID principles, and layered architecture
+- **Databases** · Schema design, joins, transactions and stored procedures
 - **Development** · Data structures and algorithms, SLF4J, Logback, IntelliJ IDEA and VS Code
 
 </details>
